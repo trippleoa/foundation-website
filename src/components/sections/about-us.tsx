@@ -1,9 +1,9 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { HeartHand, ShieldCheck, TrendingUp } from 'lucide-react';
+import { HeartHandshake, ShieldCheck, TrendingUp } from 'lucide-react';
 
 const values = [
   {
-    icon: <HeartHand className="h-8 w-8 text-primary" />,
+    icon: <HeartHandshake className="h-8 w-8 text-primary" />,
     title: 'Our Mission',
     description:
       'To provide comprehensive support to vulnerable women and children, fostering an environment of safety, growth, and empowerment.',

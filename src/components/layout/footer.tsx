@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { HeartHand, Github, Twitter, Mail } from 'lucide-react';
+import { HeartHandshake, Github, Twitter, Mail } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container grid items-center gap-8 pb-8 pt-6 md:py-8">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center space-x-2">
-            <HeartHand className="h-8 w-8 text-primary" />
+            <HeartHandshake className="h-8 w-8 text-primary" />
             <span className="text-xl font-bold font-headline">HopeHarbor Foundation</span>
           </div>
           <div className="flex items-center gap-4">
